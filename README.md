@@ -2,22 +2,17 @@
 
 R-based workflow developed during my Master's thesis in Bioinformatics and Biostatistics.
 
-The project focused on the analysis of ¹H NMR serum metabolomics data from colorectal cancer and control samples, including preprocessing, multivariate analysis and machine learning approaches for biomarker discovery.
+The project focused on the analysis of ¹H NMR serum metabolomics data from colorectal cancer and control samples, including preprocessing and multivariate analysis approaches for biomarker discovery.
 
 ## Methods
 
 - PCA
 - PLS-DA
 - OPLS-DA
-- Random Forest
-- Support Vector Machine (SVM)
-- ROC/AUC evaluation
 
-## Tools
+## Language
 
-- R / RStudio
-- SIMCA
-- MetaboAnalyst
+- R 
 
 ## Context
 
