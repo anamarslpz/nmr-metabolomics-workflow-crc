@@ -1,4 +1,4 @@
-# NMR Metabolomics Workflow
+# NMR-based Metabolomics Workflow
 
 R-based workflow developed during my Master's thesis in Bioinformatics and Biostatistics.
 
